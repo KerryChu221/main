@@ -110,10 +110,12 @@ HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,stripe.com,AI
 
 #claude
-DOMAIN-SUFFIX, claude.ai, 代理
-DOMAIN-SUFFIX, siftscience.com, 代理
-DOMAIN-SUFFIX, anthropic.com, 代理
-DOMAIN-SUFFIX, prodregistryv2.org, 代理
+# Claude
+DOMAIN-SUFFIX, anthropic.com, AI
+DOMAIN-SUFFIX, claude.ai, AI
+DOMAIN-SUFFIX, claude.com, AI
+DOMAIN-SUFFIX, prodregistryv2.org, AI
+DOMAIN-SUFFIX, siftscience.com, AI
 
 #cloudflare
 DOMAIN-SUFFIX, cloudflare.com, 代理
