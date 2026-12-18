@@ -209,7 +209,6 @@ DOMAIN-SUFFIX, whrq.net, 代理
 
 
 #Facebook
-DOMAIN-SUFFIX, fb.com, 代理
 DOMAIN-SUFFIX, facebook.br, 代理
 DOMAIN-SUFFIX, facebook.com, 代理
 DOMAIN-SUFFIX, facebook.design, 代理
@@ -218,8 +217,15 @@ DOMAIN-SUFFIX, facebook.in, 代理
 DOMAIN-SUFFIX, facebook.nl, 代理
 DOMAIN-SUFFIX, facebook.se, 代理
 DOMAIN-SUFFIX, facebookmail.com, 代理
+DOMAIN-SUFFIX, fb.com, 代理
+DOMAIN-SUFFIX, fb.me, 代理
 DOMAIN-SUFFIX, fbcdn.net, 代理
-
+DOMAIN-SUFFIX, fbsbx.com, 代理
+DOMAIN-SUFFIX, fbwat.ch, 代理
+DOMAIN-SUFFIX, freebasics.com, 代理
+DOMAIN-SUFFIX, internet.org, 代理
+DOMAIN-SUFFIX, m.me, 代理
+DOMAIN-SUFFIX, messenger.com, 代理
 
 #GitHub
 DOMAIN-SUFFIX, github.com, 代理
