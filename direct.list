@@ -1,5 +1,4 @@
-#
-
+# LAN
 IP-CIDR, 192.168.0.0/16, DIRECT, NO-RESOLVE
 IP-CIDR, 10.0.0.0/8, DIRECT, NO-RESOLVE
 IP-CIDR, 172.16.0.0/12, DIRECT, NO-RESOLVE
@@ -10,7 +9,7 @@ IP6-CIDR, fc00::/7, DIRECT, NO-RESOLVE
 IP6-CIDR, fe80::/10, DIRECT, NO-RESOLVE
 IP6-CIDR, fd00::/8, DIRECT, NO-RESOLVE
 
-# Remove these lines below if you don't have trouble accessing Apple resources
+# Apple
 DOMAIN-SUFFIX, apple.com, DIRECT
 DOMAIN-SUFFIX, apple.com.cn, DIRECT
 DOMAIN-SUFFIX, appstore.com, DIRECT
@@ -23,15 +22,13 @@ DOMAIN-SUFFIX, apple-mapkit.com, DIRECT
 DOMAIN-SUFFIX, apple-dns.net, DIRECT
 DOMAIN-SUFFIX, apple.co, DIRECT
 DOMAIN, www-cdn.icloud.com.akadns.net, DIRECT
-DOMAIN,apple.comscoreresearch.com, DIRECT
+DOMAIN, apple.comscoreresearch.com, DIRECT
 DOMAIN-SUFFIX, aaplimg.com, DIRECT
 DOMAIN-SUFFIX, akadns.net, DIRECT
 DOMAIN-SUFFIX, cdn-apple.com, DIRECT
 DOMAIN-SUFFIX, crashlytics.com, DIRECT
 DOMAIN-SUFFIX, me.com, DIRECT
 DOMAIN-SUFFIX, mzstatic.com, DIRECT
-DOMAIN-SUFFIX, cdn-apple.com, DIRECT
-DOMAIN-SUFFIX, crashlytics.com, DIRECT
 DOMAIN-SUFFIX, itunes.com, DIRECT
 IP-CIDR, 17.0.0.0/8, DIRECT, NO-RESOLVE
 IP-CIDR, 63.92.224.0/19, DIRECT, NO-RESOLVE
@@ -43,14 +40,12 @@ IP-CIDR, 144.178.48.0/20, DIRECT, NO-RESOLVE
 IP-CIDR, 192.35.50.0/24, DIRECT, NO-RESOLVE
 IP-CIDR, 198.183.17.0/24, DIRECT, NO-RESOLVE
 IP-CIDR, 205.180.175.0/24, DIRECT, NO-RESOLVE
-#
-#加速访问量最大的网站
-# Baidu/iqiyi
+
+# Direct
 DOMAIN-SUFFIX, baidu.com, DIRECT
 DOMAIN-SUFFIX, baidubcr.com, DIRECT
 DOMAIN-SUFFIX, bdstatic.com, DIRECT
 DOMAIN-SUFFIX, yunjiasu-cdn.net, DIRECT
-# Alibaba
 DOMAIN-SUFFIX, taobao.com, DIRECT
 DOMAIN-SUFFIX, alicdn.com, DIRECT
 DOMAIN, blzddist1-a.akamaihd.net, DIRECT
@@ -65,10 +60,8 @@ DOMAIN-SUFFIX, 163.com, DIRECT
 DOMAIN-SUFFIX, 163yun.com, DIRECT
 DOMAIN-SUFFIX, 10jqka.com.cn, DIRECT
 DOMAIN-SUFFIX, 21cn.com, DIRECT
-DOMAIN-SUFFIX, 343480.com, DIRECT
 DOMAIN-SUFFIX, 360buyimg.com, DIRECT
 DOMAIN-SUFFIX, 360in.com, DIRECT
-DOMAIN-SUFFIX, 51ym.me, DIRECT
 DOMAIN-SUFFIX, 71.am.com, DIRECT
 DOMAIN-SUFFIX, 8686c.com, DIRECT
 DOMAIN-SUFFIX, abchina.com, DIRECT
@@ -81,7 +74,6 @@ DOMAIN-SUFFIX, aip.org, DIRECT
 DOMAIN-SUFFIX, air-matters.com, DIRECT
 DOMAIN-SUFFIX, air-matters.io, DIRECT
 DOMAIN-SUFFIX, aixifan.com, DIRECT
-DOMAIN-SUFFIX, akadns.net, DIRECT
 DOMAIN-SUFFIX, alibaba.com, DIRECT
 DOMAIN-SUFFIX, alikunlun.com, DIRECT
 DOMAIN-SUFFIX, alipay.com, DIRECT
@@ -98,7 +90,6 @@ DOMAIN-SUFFIX, astm.org, DIRECT
 DOMAIN-SUFFIX, autonavi.com, DIRECT
 DOMAIN-SUFFIX, awesome-hd.me, DIRECT
 DOMAIN-SUFFIX, b612.net, DIRECT
-DOMAIN-SUFFIX, baduziyuan.com, DIRECT
 DOMAIN-SUFFIX, bdatu.com, DIRECT
 DOMAIN-SUFFIX, beitaichufang.com, DIRECT
 DOMAIN-SUFFIX, biliapi.com, DIRECT
@@ -124,7 +115,6 @@ DOMAIN-SUFFIX, chinaso.com, DIRECT
 DOMAIN-SUFFIX, chua.pro, DIRECT
 DOMAIN-SUFFIX, chuimg.com, DIRECT
 DOMAIN-SUFFIX, chunyu.mobi, DIRECT
-DOMAIN-SUFFIX, chushou.tv, DIRECT
 DOMAIN-SUFFIX, clarivate.com, DIRECT
 DOMAIN-SUFFIX, classix-unlimited.co.uk, DIRECT
 DOMAIN-SUFFIX, cmbchina.com, DIRECT
@@ -138,15 +128,15 @@ DOMAIN-SUFFIX, dfcfw.com, DIRECT
 DOMAIN-SUFFIX, didialift.com, DIRECT
 DOMAIN-SUFFIX, didiglobal.com, DIRECT
 DOMAIN-SUFFIX, dingtalk.com, DIRECT
+DOMAIN-SUFFIX, dns.pub, DIRECT
 DOMAIN-SUFFIX, docschina.org, DIRECT
+DOMAIN-SUFFIX, doh.pub, DIRECT
 DOMAIN-SUFFIX, douban.com, DIRECT
 DOMAIN-SUFFIX, doubanio.com, DIRECT
 DOMAIN-SUFFIX, douyu.com, DIRECT
 DOMAIN-SUFFIX, duokan.com, DIRECT
 DOMAIN-SUFFIX, dxycdn.com, DIRECT
-DOMAIN-SUFFIX, dytt8.net, DIRECT
 DOMAIN-SUFFIX, eastmoney.com, DIRECT
-DOMAIN-SUFFIX, ebscoDOMAIN.com, DIRECT
 DOMAIN-SUFFIX, emerald.com, DIRECT
 DOMAIN-SUFFIX, empornium.me, DIRECT
 DOMAIN-SUFFIX, engineeringvillage.com, DIRECT
@@ -172,7 +162,6 @@ DOMAIN-SUFFIX, hdslb.com, DIRECT
 DOMAIN-SUFFIX, hicloud.com, DIRECT
 DOMAIN-SUFFIX, hitv.com, DIRECT
 DOMAIN-SUFFIX, hongxiu.com, DIRECT
-DOMAIN-SUFFIX, DOMAINbuf.com, DIRECT
 DOMAIN-SUFFIX, huxiucdn.com, DIRECT
 DOMAIN-SUFFIX, huya.com, DIRECT
 DOMAIN-SUFFIX, icetorrent.org, DIRECT
@@ -216,6 +205,7 @@ DOMAIN-SUFFIX, lofter.com, DIRECT
 DOMAIN-SUFFIX, loli.net, DIRECT
 DOMAIN-SUFFIX, luojilab.com, DIRECT
 DOMAIN-SUFFIX, madsrevolution.net, DIRECT
+DOMAIN-SUFFIX, manmanbuy.com, DIRECT
 DOMAIN-SUFFIX, maoyan.com, DIRECT
 DOMAIN-SUFFIX, maoyun.tv, DIRECT
 DOMAIN-SUFFIX, meipai.com, DIRECT
@@ -275,9 +265,6 @@ DOMAIN-SUFFIX, qhimg.com, DIRECT
 DOMAIN-SUFFIX, qhres.com, DIRECT
 DOMAIN-SUFFIX, qidian.com, DIRECT
 DOMAIN-SUFFIX, qq.com, DIRECT
-DOMAIN-SUFFIX, wechat.com, DIRECT
-DOMAIN-SUFFIX, dns.pub, DIRECT
-DOMAIN-SUFFIX, doh.pub, DIRECT
 DOMAIN-SUFFIX, qyer.com, DIRECT
 DOMAIN-SUFFIX, qyerstatic.com, DIRECT
 DOMAIN-SUFFIX, raychase.net, DIRECT
@@ -349,6 +336,7 @@ DOMAIN-SUFFIX, weibo.com, DIRECT
 DOMAIN-SUFFIX, weibocdn.com, DIRECT
 DOMAIN-SUFFIX, weico.cc, DIRECT
 DOMAIN-SUFFIX, weidian.com, DIRECT
+DOMAIN-SUFFIX, wechat.com, DIRECT
 DOMAIN-SUFFIX, westlaw.com, DIRECT
 DOMAIN-SUFFIX, whatismyip.com, DIRECT
 DOMAIN-SUFFIX, wiley.com, DIRECT
@@ -357,8 +345,6 @@ DOMAIN-SUFFIX, windowsupdate.com, DIRECT
 DOMAIN-SUFFIX, worldbank.org, DIRECT
 DOMAIN-SUFFIX, worldscientific.com, DIRECT
 DOMAIN-SUFFIX, xiachufang.com, DIRECT
-DOMAIN-SUFFIX, xiami.com, DIRECT
-DOMAIN-SUFFIX, xiami.net, DIRECT
 DOMAIN-SUFFIX, xiaomi.com, DIRECT
 DOMAIN-SUFFIX, xiaohongshu.com, DIRECT
 DOMAIN-SUFFIX, xhscdn.com, DIRECT
@@ -373,17 +359,3 @@ DOMAIN-SUFFIX, zhangzishi.cc, DIRECT
 DOMAIN-SUFFIX, zhihu.com, DIRECT
 DOMAIN-SUFFIX, zhimg.com, DIRECT
 DOMAIN-SUFFIX, zhuihd.com, DIRECT
-DOMAIN-SUFFIX, zimuzu.io, DIRECT
-DOMAIN-SUFFIX, zimuzu.tv, DIRECT
-DOMAIN-SUFFIX, zmz2019.com, DIRECT
-DOMAIN-SUFFIX, zmzapi.com, DIRECT
-DOMAIN-SUFFIX, zmzapi.net, DIRECT
-DOMAIN-SUFFIX, zmzfile.com, DIRECT
-DOMAIN-SUFFIX, manmanbuy.com, DIRECT
-
-
-
-
-
-
-
