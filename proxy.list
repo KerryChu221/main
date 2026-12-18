@@ -246,63 +246,63 @@ DOMAIN-SUFFIX, thegithubshop.com, 代理
 
 
 #Google
-DOMAIN-keyword, google, 代理
-DOMAIN-SUFFIX, google.com, 代理
-DOMAIN-SUFFIX, google.com.hk, 代理
-DOMAIN-SUFFIX, googleusercontent.com, YouTube
-DOMAIN-SUFFIX, gstatic.com, 代理
-DOMAIN-SUFFIX, googleadservices.com, 代理
-DOMAIN-SUFFIX, app-measurement.com, 代理
-DOMAIN-SUFFIX, ampproject.org, 代理
-DOMAIN-SUFFIX, doubleclick.net, 代理
-DOMAIN-SUFFIX, abc.xyz, 代理
-DOMAIN-SUFFIX, android.com, 代理
-DOMAIN-SUFFIX, androidify.com, 代理
-DOMAIN-SUFFIX, appspot.com, 代理
-DOMAIN-SUFFIX, autodraw.com, 代理
-DOMAIN-SUFFIX, capitalg.com, 代理
-DOMAIN-SUFFIX, certificate-transparency.org, 代理
-DOMAIN-SUFFIX, chrome.com, 代理
-DOMAIN-SUFFIX, chromeexperiments.com, 代理
-DOMAIN-SUFFIX, chromestatus.com, 代理
-DOMAIN-SUFFIX, chromium.org, 代理
-DOMAIN-SUFFIX, creativelab5.com, 代理
-DOMAIN-SUFFIX, debug.com, 代理
-DOMAIN-SUFFIX, deepmind.com, 代理
-DOMAIN-SUFFIX, dialogflow.com, 代理
-DOMAIN-SUFFIX, firebaseio.com, 代理
-DOMAIN-SUFFIX, getmdl.io, 代理
-DOMAIN-SUFFIX, getoutline.org, 代理
-DOMAIN-SUFFIX, gmail.com, 代理
-DOMAIN-SUFFIX, gmodules.com, 代理
-DOMAIN-SUFFIX, godoc.org, 代理
-DOMAIN-SUFFIX, golang.org, 代理
-DOMAIN-SUFFIX, gv.com, 代理
-DOMAIN-SUFFIX, gvt0.com, 代理
-DOMAIN-SUFFIX, gvt1.com, 代理
-DOMAIN-SUFFIX, gvt3.com, 代理
-DOMAIN-SUFFIX, gwtproject.org, 代理
-DOMAIN-SUFFIX, itasoftware.com, 代理
-DOMAIN-SUFFIX, madewithcode.com, 代理
-DOMAIN-SUFFIX, material.io, 代理
-DOMAIN-SUFFIX, polymer-project.org, 代理
-DOMAIN-SUFFIX, recaptcha.net, 代理
-DOMAIN-SUFFIX, shattered.io, 代理
-DOMAIN-SUFFIX, synergyse.com, 代理
-DOMAIN-SUFFIX, tensorflow.org, 代理
-DOMAIN-SUFFIX, tfhub.dev, 代理
-DOMAIN-SUFFIX, tiltbrush.com, 代理
-DOMAIN-SUFFIX, waveprotocol.org, 代理
-DOMAIN-SUFFIX, waymo.com, 代理
-DOMAIN-SUFFIX, webmproject.org, 代理
-DOMAIN-SUFFIX, webrtc.org, 代理
-DOMAIN-SUFFIX, whatbrowser.org, 代理
-DOMAIN-SUFFIX, widevine.com, 代理
-DOMAIN-SUFFIX, x.company, 代理
-DOMAIN-SUFFIX, xn--ngstr-lra8j.com, 代理
-#Google Voice
-DOMAIN-SUFFIX, voice.telephony.goog, YouTube
-IP-CIDR, 74.125.0.0/16, YouTube, NO-RESOLVE
+# Gemini
+HOST-SUFFIX,gemini.google.com,AI
+HOST-SUFFIX,bard.google.com,AI
+HOST-SUFFIX,aistudio.google.com,AI
+HOST-SUFFIX,makersuite.google.com,AI
+HOST-SUFFIX,ai.google.dev,AI
+HOST-SUFFIX,generativelanguage.googleapis.com,AI
+HOST-SUFFIX,aiplatform.googleapis.com,AI
+HOST-SUFFIX,alkalimakersuite-pa.clients6.google.com,AI
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com,AI
+HOST,googleapis.l.google.com,AI
+HOST,generativelanguage.l.google.com,AI
+
+# Google Voice
+HOST-SUFFIX,voice.google.com,YouTube
+HOST-SUFFIX,voice.telephony.goog,YouTube
+IP-CIDR,74.125.0.0/16,YouTube,no-resolve
+
+# YouTube
+HOST-SUFFIX,youtubei.googleapis.com,YouTube
+HOST-SUFFIX,youtube.com,YouTube
+HOST-SUFFIX,youtu.be,YouTube
+HOST-SUFFIX,yt.be,YouTube
+HOST-SUFFIX,googlevideo.com,YouTube
+HOST-SUFFIX,ytimg.com,YouTube
+HOST,youtube-nocookie.com,YouTube
+HOST,withyoutube.com,YouTube
+HOST,wide-youtube.l.google.com,YouTube
+HOST,youtube-ui.l.google.com,YouTube
+HOST-SUFFIX,youtubeeducation.com,YouTube
+HOST-SUFFIX,youtubefanfest.com,YouTube
+HOST-SUFFIX,youtubegaming.com,YouTube
+HOST-SUFFIX,youtubego.com,YouTube
+HOST-SUFFIX,youtubekids.com,YouTube
+HOST-SUFFIX,youtubemobilesupport.com,YouTube
+
+# Google
+HOST,oauth2.googleapis.com,代理
+HOST,mtalk.google.com,代理
+HOST-SUFFIX,google.com,代理
+HOST-SUFFIX,google.com.hk,代理
+HOST-SUFFIX,googleapis.com,代理
+HOST-SUFFIX,googleusercontent.com,代理
+HOST-SUFFIX,gstatic.com,代理
+HOST-SUFFIX,gmail.com,代理
+HOST-SUFFIX,ggpht.com,代理
+HOST-SUFFIX,recaptcha.net,代理
+HOST-SUFFIX,appspot.com,代理
+HOST-SUFFIX,firebaseio.com,代理
+HOST-SUFFIX,android.com,代理
+HOST-SUFFIX,chrome.com,代理
+HOST-SUFFIX,chromium.org,代理
+HOST-SUFFIX,gvt0.com,代理
+HOST-SUFFIX,gvt1.com,代理
+HOST-SUFFIX,gvt3.com,代理
+HOST-SUFFIX,xn--ngstr-lra8j.com,代理
 
 #Grok
 DOMAIN-SUFFIX, x.ai, 代理
@@ -588,25 +588,6 @@ DOMAIN-SUFFIX, wp.com, 代理
 DOMAIN-SUFFIX, wpvip.com, 代理
 
 
-#Youtube
-DOMAIN-SUFFIX, ggpht.cn, YouTube
-DOMAIN-SUFFIX, ggpht.com, YouTube
-DOMAIN-SUFFIX, googlevideo.com, YouTube
-DOMAIN, wide-youtube.l.google.com, YouTube
-DOMAIN, withyoutube.com, YouTube
-DOMAIN-SUFFIX, youtu.be, YouTube
-DOMAIN, youtube-nocookie.com, YouTube
-DOMAIN, youtube-ui.l.google.com, YouTube
-DOMAIN-SUFFIX, youtube.com, YouTube
-DOMAIN-SUFFIX, googleapis.com, YouTube
-DOMAIN-SUFFIX, youtubeeducation.com, YouTube
-DOMAIN-SUFFIX, youtubefanfest.com, YouTube
-DOMAIN-SUFFIX, youtubegaming.com, YouTube
-DOMAIN-SUFFIX, youtubego.com, YouTube
-DOMAIN-SUFFIX, youtubekids.com, YouTube
-DOMAIN-SUFFIX, youtubemobilesupport.com, YouTube
-DOMAIN-SUFFIX, yt.be, YouTube
-DOMAIN-SUFFIX, ytimg.com, YouTube
 
 DOMAIN-SUFFIX, receiptcheck.quantumult.app, 代理
 
