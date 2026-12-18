@@ -408,28 +408,19 @@ IP-ASN, 62041, 代理, NO-RESOLVE
 
 
 #twitter
-DOMAIN-SUFFIX, twimg.com, 代理
-DOMAIN-SUFFIX, twitter.com, 代理
-DOMAIN-SUFFIX, t.co, 代理
-DOMAIN-SUFFIX, ads-twitter.com, 代理
+# X / Twitter
 DOMAIN-SUFFIX, cms-twdigitalassets.com, 代理
-DOMAIN-SUFFIX, periscope.tv, 代理
-DOMAIN-SUFFIX, pscp.tv, 代理
-DOMAIN-SUFFIX, tellapart.com, 代理
-DOMAIN-SUFFIX, tweetdeck.com, 代理
-DOMAIN-SUFFIX, twitpic.com, 代理
+DOMAIN-SUFFIX, t.co, 代理
+DOMAIN-SUFFIX, twimg.com, 代理
 DOMAIN-SUFFIX, twitter.biz, 代理
+DOMAIN-SUFFIX, twitter.com, 代理
 DOMAIN-SUFFIX, twitter.jp, 代理
 DOMAIN-SUFFIX, twittercommunity.com, 代理
-DOMAIN-SUFFIX, twitterflightschool.com, 代理
 DOMAIN-SUFFIX, twitterinc.com, 代理
 DOMAIN-SUFFIX, twitteroauth.com, 代理
-DOMAIN-SUFFIX, twitterstat.us, 代理
 DOMAIN-SUFFIX, twtrdns.net, 代理
 DOMAIN-SUFFIX, twttr.com, 代理
 DOMAIN-SUFFIX, twttr.net, 代理
-DOMAIN-SUFFIX, twvid.com, 代理
-DOMAIN-SUFFIX, vine.co, 代理
 DOMAIN-SUFFIX, x.com, 代理
 
 
