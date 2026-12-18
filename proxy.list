@@ -123,54 +123,54 @@ DOMAIN-SUFFIX, blogblog.com, 代理
 DOMAIN-SUFFIX, blogspot.com, 代理
 
 #Chatgpt
-DOMAIN-SUFFIX, openai.com, ChatGPT
-DOMAIN-SUFFIX, chatgpt.com, ChatGPT
-DOMAIN-SUFFIX, oaistatic.com, ChatGPT
-DOMAIN-SUFFIX, oaiusercontent.com, ChatGPT
-DOMAIN-SUFFIX, api.revenuecat.com, ChatGPT
-# CDN & API
-DOMAIN, openai.com.cdn.cloudflare.net, ChatGPT
-DOMAIN, openaiapi-site.azureedge.net, ChatGPT
-DOMAIN, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net, ChatGPT
-DOMAIN, openaicomproductionae4b.blob.core.windows.net, ChatGPT
-DOMAIN, production-openaicom-storage.azureedge.net, ChatGPT
-# tracking @ads
-DOMAIN, o33249.ingest.sentry.io, ChatGPT
-DOMAIN, openaicom.imgix.net, ChatGPT
-#add
-DOMAIN-SUFFIX, datadoghq.com, ChatGPT
-DOMAIN-SUFFIX, browser-intake-datadoghq.com, ChatGPT
-DOMAIN, api.statsig.com, ChatGPT
-DOMAIN, chat.openai.com.cdn.cloudflare.net, ChatGPT
-DOMAIN, static.cloudflareinsights.com, ChatGPT
-DOMAIN-SUFFIX, algolia.net, ChatGPT
-DOMAIN-SUFFIX, auth0.com, ChatGPT
-DOMAIN-SUFFIX, cdn.cloudflare.net, ChatGPT
-DOMAIN-SUFFIX, challenges.cloudflare.com, ChatGPT
-DOMAIN-SUFFIX, chatgpt.livekit.cloud, ChatGPT
-DOMAIN-SUFFIX, client-api.arkoselabs.com, ChatGPT
-DOMAIN-SUFFIX, events.statsigapi.net, ChatGPT
-DOMAIN-SUFFIX, featuregates.org, ChatGPT
-DOMAIN-SUFFIX, DOMAIN.livekit.cloud, ChatGPT
-DOMAIN-SUFFIX, identrust.com, ChatGPT
-DOMAIN-SUFFIX, intercom.io, ChatGPT
-DOMAIN-SUFFIX, intercomcdn.com, ChatGPT
-DOMAIN-SUFFIX, launchdarkly.com, ChatGPT
-DOMAIN-SUFFIX, observeit.net, ChatGPT
-DOMAIN-SUFFIX, openaiapi-site.azureedge.net, ChatGPT
-DOMAIN-SUFFIX, openaicom.imgix.net, ChatGPT
-DOMAIN-SUFFIX, poe.com, ChatGPT
-DOMAIN-SUFFIX, segment.io, ChatGPT
-DOMAIN-SUFFIX, sentry.io, ChatGPT
-DOMAIN-SUFFIX, stripe.com, ChatGPT
-DOMAIN-SUFFIX, turn.livekit.cloud, ChatGPT
-IP-CIDR, 138.2.88.169/16, ChatGPT, NO-RESOLVE
-IP-CIDR, 24.199.123.28/32, ChatGPT, NO-RESOLVE
-IP-CIDR, 45.76.214.191/32, ChatGPT, NO-RESOLVE
-IP-CIDR, 64.23.132.171/32, ChatGPT, NO-RESOLVE
-IP-CIDR, 143.198.200.27/32, ChatGPT, NO-RESOLVE
-IP-CIDR, 159.89.204.203/32, ChatGPT, NO-RESOLVE
-IP-CIDR, 129.150.51.169/16, ChatGPT, NO-RESOLVE
+# 核心域名
+HOST-SUFFIX,openai.com,AI
+HOST-SUFFIX,chatgpt.com,AI
+HOST-SUFFIX,ai.com,AI
+HOST-SUFFIX,oaistatic.com,AI
+HOST-SUFFIX,oaiusercontent.com,AI
+HOST-SUFFIX,poe.com,AI
+
+# API / CDN / 认证 / 风控
+HOST,chat.openai.com.cdn.cloudflare.net,AI
+HOST,openai.com.cdn.cloudflare.net,AI
+HOST,openai-api.arkoselabs.com,AI
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,AI
+HOST,openaicomproductionae4b.blob.core.windows.net,AI
+HOST,production-openaicom-storage.azureedge.net,AI
+HOST,static.cloudflareinsights.com,AI
+HOST-SUFFIX,api.revenuecat.com,AI
+HOST-SUFFIX,algolia.net,AI
+HOST-SUFFIX,api.statsig.com,AI
+HOST-SUFFIX,auth0.com,AI
+HOST-SUFFIX,challenges.cloudflare.com,AI
+HOST-SUFFIX,chatgpt.livekit.cloud,AI
+HOST-SUFFIX,client-api.arkoselabs.com,AI
+HOST-SUFFIX,datadoghq.com,AI
+HOST-SUFFIX,events.statsigapi.net,AI
+HOST-SUFFIX,featuregates.org,AI
+HOST-SUFFIX,host.livekit.cloud,AI
+HOST-SUFFIX,identrust.com,AI
+HOST-SUFFIX,intercom.io,AI
+HOST-SUFFIX,intercomcdn.com,AI
+HOST-SUFFIX,launchdarkly.com,AI
+HOST-SUFFIX,observeit.net,AI
+HOST-SUFFIX,openaiapi-site.azureedge.net,AI
+HOST-SUFFIX,openaicom.imgix.net,AI
+HOST-SUFFIX,segment.io,AI
+HOST-SUFFIX,sentry.io,AI
+HOST-SUFFIX,stripe.com,AI
+HOST-SUFFIX,turn.livekit.cloud,AI
+
+# IP 与 ASN
+IP-CIDR,24.199.123.28/32,AI,no-resolve
+IP-CIDR,45.76.214.191/32,AI,no-resolve
+IP-CIDR,64.23.132.171/32,AI,no-resolve
+IP-CIDR,143.198.200.27/32,AI,no-resolve
+IP-CIDR,159.89.204.203/32,AI,no-resolve
+IP-CIDR,138.2.0.0/16,AI,no-resolve
+IP-CIDR,129.150.0.0/16,AI,no-resolve
+IP-ASN,20473,AI,no-resolve
 
 #claude
 DOMAIN-SUFFIX, claude.ai, 代理
