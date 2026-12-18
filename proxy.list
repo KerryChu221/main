@@ -58,33 +58,20 @@ DOMAIN-SUFFIX, fastly.net, 代理
 DOMAIN-SUFFIX, ssl-images-amazon.com, 代理
 
 #BBC
+# BBC
 DOMAIN-SUFFIX, bbc-reporting-api.app, 代理
 DOMAIN-SUFFIX, bbc.co.uk, 代理
 DOMAIN-SUFFIX, bbc.com, 代理
 DOMAIN-SUFFIX, bbc.in, 代理
 DOMAIN-SUFFIX, bbc.mp-pxcdn.com, 代理
 DOMAIN-SUFFIX, bbc.net.uk, 代理
-DOMAIN-SUFFIX, bbcfmt.s.llnwi.net, 代理
 DOMAIN-SUFFIX, bbci.co.uk, 代理
 DOMAIN-SUFFIX, bbcmedia.co.uk, 代理
 DOMAIN-SUFFIX, bbcpersian.com, 代理
 DOMAIN-SUFFIX, bbcverticals.com, 代理
 DOMAIN-SUFFIX, bidi.net.uk, 代理
-DOMAIN, aod-pod-uk-live.akamaized.net, 代理
-DOMAIN, as-dash-uk-live.akamaized.net, 代理
-DOMAIN, as-hls-uk-live.akamaized.net, 代理
-DOMAIN, ve-dash-uk-live.akamaized.net, 代理
-DOMAIN, ve-uhd-push-uk-live.akamaized.net, 代理
-DOMAIN, vod-dash-uk-live.akamaized.net, 代理
-DOMAIN, vod-dash-ww-live.akamaized.net, 代理
-DOMAIN, vod-hls-uk-live.akamaized.net, 代理
-DOMAIN, vod-sub-uk-live.akamaized.net, 代理
-DOMAIN, vod-thumb-uk-live.akamaized.net, 代理
-DOMAIN, vod-thumb-ww-live.akamaized.net, 代理
-DOMAIN, vs-cmaf-push-uk-live.akamaized.net, 代理
-DOMAIN, vs-cmaf-pushb-ww-live.akamaized.net, 代理
-DOMAIN, vs-hls-push-uk-live.akamaized.net, 代理
-DOMAIN, vs-hls-pushb-uk-live.akamaized.net, 代理
+DOMAIN-KEYWORD, uk-live.akamaized.net, 代理
+DOMAIN-KEYWORD, ww-live.akamaized.net, 代理
 
 
 #Blogspot
