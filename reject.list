@@ -53,5 +53,3 @@ DOMAIN-SUFFIX, adq.chinaso.com, REJECT
 
 # 12306
 DOMAIN, ad.12306.cn, REJECT
-
-geoip, cn, direct
