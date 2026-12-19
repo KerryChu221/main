@@ -247,7 +247,7 @@ DOMAIN, oauth2.googleapis.com, 代理
 DOMAIN, mtalk.google.com, 代理
 DOMAIN-SUFFIX, google.com, 代理
 DOMAIN-SUFFIX, google.com.hk, 代理
-DOMAIN-SUFFIX, googleapis.com, 代理
+DOMAIN-SUFFIX, googleapis.com, AI
 DOMAIN-SUFFIX, googleusercontent.com, 代理
 DOMAIN-SUFFIX, gstatic.com, 代理
 DOMAIN-SUFFIX, gmail.com, 代理
