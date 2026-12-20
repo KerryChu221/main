@@ -219,9 +219,9 @@ DOMAIN, googleapis.l.google.com, AI
 DOMAIN, generativelanguage.l.google.com, AI
 
 # Google Voice
-DOMAIN-SUFFIX, voice.google.com, YouTube
-DOMAIN-SUFFIX, voice.telephony.goog, YouTube
-IP-CIDR, 74.125.0.0/16, YouTube, NO-RESOLVE
+DOMAIN-SUFFIX, voice.google.com, 美国
+DOMAIN-SUFFIX, voice.telephony.goog, 美国
+IP-CIDR, 74.125.0.0/16, 美国, NO-RESOLVE
 
 # YouTube
 DOMAIN-SUFFIX, youtubei.googleapis.com, YouTube
