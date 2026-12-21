@@ -263,6 +263,10 @@ DOMAIN-SUFFIX, gvt1.com, 代理
 DOMAIN-SUFFIX, gvt3.com, 代理
 DOMAIN-SUFFIX, xn--ngstr-lra8j.com, 代理
 
+DOMAIN-SUFFIX, app-ads-services.com, 代理
+DOMAIN-SUFFIX, app-analytics-services.com, 代理
+
+
 ## Grok
 DOMAIN-SUFFIX, x.ai, 代理
 DOMAIN-SUFFIX, featureassets.org, 代理
