@@ -1,42 +1,42 @@
-# LAN
-IP-CIDR, 192.168.0.0/16, DIRECT, NO-RESOLVE
-IP-CIDR, 10.0.0.0/8, DIRECT, NO-RESOLVE
-IP-CIDR, 172.16.0.0/12, DIRECT, NO-RESOLVE
-IP-CIDR, 127.0.0.0/8, DIRECT, NO-RESOLVE
-IP-CIDR, 100.64.0.0/10, DIRECT, NO-RESOLVE
-IP6-CIDR, ::1/128, DIRECT, NO-RESOLVE
-IP6-CIDR, fc00::/7, DIRECT, NO-RESOLVE
-IP6-CIDR, fe80::/10, DIRECT, NO-RESOLVE
-IP6-CIDR, fd00::/8, DIRECT, NO-RESOLVE
+#LAN
+IP-CIDR,192.168.0.0/16,direct,no-resolve
+IP-CIDR,10.0.0.0/8,direct,no-resolve
+IP-CIDR,172.16.0.0/12,direct,no-resolve
+IP-CIDR,127.0.0.0/8,direct,no-resolve
+IP-CIDR,100.64.0.0/10,direct,no-resolve
+IP6-CIDR,::1/128,direct,no-resolve
+IP6-CIDR,fc00::/7,direct,no-resolve
+IP6-CIDR,fe80::/10,direct,no-resolve
+IP6-CIDR,fd00::/8,direct,no-resolve
 
-# Apple
-DOMAIN-SUFFIX, apple.com, DIRECT
-DOMAIN-SUFFIX, apple.com.cn, DIRECT
-DOMAIN-SUFFIX, appstore.com, DIRECT
-DOMAIN-SUFFIX, icloud.com, DIRECT
-DOMAIN-SUFFIX, icloud.com.cn, DIRECT
-DOMAIN-SUFFIX, icloud-content.com, DIRECT
-DOMAIN-SUFFIX, apple.news, DIRECT
-DOMAIN-SUFFIX, apple-cloudkit.com, DIRECT
-DOMAIN-SUFFIX, apple-mapkit.com, DIRECT
-DOMAIN-SUFFIX, apple-dns.net, DIRECT
-DOMAIN-SUFFIX, apple.co, DIRECT
-DOMAIN, www-cdn.icloud.com.akadns.net, DIRECT
-DOMAIN, apple.comscoreresearch.com, DIRECT
-DOMAIN-SUFFIX, aaplimg.com, DIRECT
-DOMAIN-SUFFIX, akadns.net, DIRECT
-DOMAIN-SUFFIX, cdn-apple.com, DIRECT
-DOMAIN-SUFFIX, crashlytics.com, DIRECT
-DOMAIN-SUFFIX, me.com, DIRECT
-DOMAIN-SUFFIX, mzstatic.com, DIRECT
-DOMAIN-SUFFIX, itunes.com, DIRECT
-IP-CIDR, 17.0.0.0/8, DIRECT, NO-RESOLVE
-IP-CIDR, 63.92.224.0/19, DIRECT, NO-RESOLVE
-IP-CIDR, 65.199.22.0/23, DIRECT, NO-RESOLVE
-IP-CIDR, 139.178.128.0/18, DIRECT, NO-RESOLVE
-IP-CIDR, 144.178.0.0/19, DIRECT, NO-RESOLVE
-IP-CIDR, 144.178.36.0/22, DIRECT, NO-RESOLVE
-IP-CIDR, 144.178.48.0/20, DIRECT, NO-RESOLVE
-IP-CIDR, 192.35.50.0/24, DIRECT, NO-RESOLVE
-IP-CIDR, 198.183.17.0/24, DIRECT, NO-RESOLVE
-IP-CIDR, 205.180.175.0/24, DIRECT, NO-RESOLVE
+#Apple
+DOMAIN-SUFFIX,apple.com,direct
+DOMAIN-SUFFIX,apple.com.cn,direct
+DOMAIN-SUFFIX,appstore.com,direct
+DOMAIN-SUFFIX,icloud.com,direct
+DOMAIN-SUFFIX,icloud.com.cn,direct
+DOMAIN-SUFFIX,icloud-content.com,direct
+DOMAIN-SUFFIX,apple.news,direct
+DOMAIN-SUFFIX,apple-cloudkit.com,direct
+DOMAIN-SUFFIX,apple-mapkit.com,direct
+DOMAIN-SUFFIX,apple-dns.net,direct
+DOMAIN-SUFFIX,apple.co,direct
+DOMAIN,www-cdn.icloud.com.akadns.net,direct
+DOMAIN,apple.comscoreresearch.com,direct
+DOMAIN-SUFFIX,aaplimg.com,direct
+DOMAIN-SUFFIX,akadns.net,direct
+DOMAIN-SUFFIX,cdn-apple.com,direct
+DOMAIN-SUFFIX,crashlytics.com,direct
+DOMAIN-SUFFIX,me.com,direct
+DOMAIN-SUFFIX,mzstatic.com,direct
+DOMAIN-SUFFIX,itunes.com,direct
+IP-CIDR,17.0.0.0/8,direct,no-resolve
+IP-CIDR,63.92.224.0/19,direct,no-resolve
+IP-CIDR,65.199.22.0/23,direct,no-resolve
+IP-CIDR,139.178.128.0/18,direct,no-resolve
+IP-CIDR,144.178.0.0/19,direct,no-resolve
+IP-CIDR,144.178.36.0/22,direct,no-resolve
+IP-CIDR,144.178.48.0/20,direct,no-resolve
+IP-CIDR,192.35.50.0/24,direct,no-resolve
+IP-CIDR,198.183.17.0/24,direct,no-resolve
+IP-CIDR,205.180.175.0/24,direct,no-resolve
