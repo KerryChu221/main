@@ -1,6 +1,6 @@
 ## Other website 2
-DOMAIN, help.steampowered.com, 代理
-DOMAIN, msub.xn--m7r52rosihxm.com, 代理
+DOMAIN,help.steampowered.com,代理
+DOMAIN,msub.xn--m7r52rosihxm.com,代理
 
 #####AI 120
 ### Chatgpt
@@ -173,9 +173,9 @@ DOMAIN,stitch.googleapis.com,AI
 ## Google
 
 # Google Voice 3
-DOMAIN-SUFFIX, voice.google.com, 美国
-DOMAIN-SUFFIX, voice.telephony.goog, 美国
-IP-CIDR, 74.125.0.0/16, 美国, NO-RESOLVE
+DOMAIN-SUFFIX,voice.google.com,美国
+DOMAIN-SUFFIX,voice.telephony.goog,美国
+IP-CIDR,74.125.0.0/16,美国,no-resolve
 
 # YouTube 385
 DOMAIN-SUFFIX,ggpht.cn,YouTube
@@ -1253,11 +1253,11 @@ DOMAIN,dropbox.zendesk.com,代理
 DOMAIN,paper-attachments.s3.amazonaws.com,代理
 
 ## DNS Leak 5
-DOMAIN-SUFFIX, browserleaks.com, 代理
-DOMAIN-SUFFIX, dnsleaktest.com, 代理
-DOMAIN-SUFFIX, ipinfo.io, 代理
-DOMAIN-SUFFIX, ipleak.net, 代理
-DOMAIN-SUFFIX, whoer.net, 代理
+DOMAIN-SUFFIX,browserleaks.com,代理
+DOMAIN-SUFFIX,dnsleaktest.com,代理
+DOMAIN-SUFFIX,ipinfo.io,代理
+DOMAIN-SUFFIX,ipleak.net,代理
+DOMAIN-SUFFIX,whoer.net,代理
 
 ## Facebook 471
 DOMAIN-SUFFIX,aboutfacebook.com,代理
@@ -1744,7 +1744,7 @@ DOMAIN-SUFFIX,graph.instagram.com,代理
 DOMAIN-SUFFIX,graph-fallback.instagram.com,代理
 
 # 1
-IP-CIDR, 31.13.64.0/20, 代理, NO-RESOLVE
+IP-CIDR,31.13.64.0/20,代理,no-resolve
 
 ## GitHub  37
 DOMAIN-SUFFIX,atom.io,代理
@@ -1789,8 +1789,8 @@ DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com,代理
 DOMAIN-SUFFIX,core.windows.net,代理
 
 # Telemetry
-DOMAIN-SUFFIX,cafe.github.com ,代理
-DOMAIN-SUFFIX,collector.github.com ,代理
+DOMAIN-SUFFIX,cafe.github.com,代理
+DOMAIN-SUFFIX,collector.github.com,代理
 
 
 
@@ -1819,25 +1819,25 @@ DOMAIN-SUFFIX,toncenter.com,代理
 DOMAIN-SUFFIX,tx.me,代理
 DOMAIN-SUFFIX,usercontent.dev,代理
 
-IP-CIDR,91.108.56.0/22,代理,NO-RESOLVE
-IP-CIDR,91.108.4.0/22,代理,NO-RESOLVE
-IP-CIDR,91.108.8.0/22,代理,NO-RESOLVE
-IP-CIDR,91.108.16.0/22,代理,NO-RESOLVE
-IP-CIDR,91.108.12.0/22,代理,NO-RESOLVE
-IP-CIDR,149.154.160.0/20,代理,NO-RESOLVE
-IP-CIDR,91.105.192.0/23,代理,NO-RESOLVE
-IP-CIDR,91.108.20.0/22,代理,NO-RESOLVE
-IP-CIDR,185.76.151.0/24,代理,NO-RESOLVE
-IP6-CIDR,2001:b28:f23d::/48,代理,NO-RESOLVE
-IP6-CIDR,2001:b28:f23f::/48,代理,NO-RESOLVE
-IP6-CIDR,2001:67c:4e8::/48,代理,NO-RESOLVE
-IP6-CIDR,2001:b28:f23c::/48,代理,NO-RESOLVE
-IP6-CIDR,2a0a:f280::/32,代理,NO-RESOLVE
-IP-ASN,211157,代理,NO-RESOLVE
-IP-ASN,44907,代理,NO-RESOLVE
-IP-ASN,59930,代理,NO-RESOLVE
-IP-ASN,62014,代理,NO-RESOLVE
-IP-ASN,62041,代理,NO-RESOLVE
+IP-CIDR,91.108.56.0/22,代理,no-resolve
+IP-CIDR,91.108.4.0/22,代理,no-resolve
+IP-CIDR,91.108.8.0/22,代理,no-resolve
+IP-CIDR,91.108.16.0/22,代理,no-resolve
+IP-CIDR,91.108.12.0/22,代理,no-resolve
+IP-CIDR,149.154.160.0/20,代理,no-resolve
+IP-CIDR,91.105.192.0/23,代理,no-resolve
+IP-CIDR,91.108.20.0/22,代理,no-resolve
+IP-CIDR,185.76.151.0/24,代理,no-resolve
+IP6-CIDR,2001:b28:f23d::/48,代理,no-resolve
+IP6-CIDR,2001:b28:f23f::/48,代理,no-resolve
+IP6-CIDR,2001:67c:4e8::/48,代理,no-resolve
+IP6-CIDR,2001:b28:f23c::/48,代理,no-resolve
+IP6-CIDR,2a0a:f280::/32,代理,no-resolve
+IP-ASN,211157,代理,no-resolve
+IP-ASN,44907,代理,no-resolve
+IP-ASN,59930,代理,no-resolve
+IP-ASN,62014,代理,no-resolve
+IP-ASN,62041,代理,no-resolve
 
 ## twitter 26
 DOMAIN-SUFFIX,ads-twitter.com,代理
@@ -1871,64 +1871,64 @@ DOMAIN,o30969.ingest.us.sentry.io,代理
 
 
 ## V2ray 3
-DOMAIN-SUFFIX, v2ray.com, 代理
-DOMAIN-SUFFIX, v2ray.cool, 代理
-DOMAIN-SUFFIX, v2fly.org, 代理
+DOMAIN-SUFFIX,v2ray.com,代理
+DOMAIN-SUFFIX,v2ray.cool,代理
+DOMAIN-SUFFIX,v2fly.org,代理
 
 ## Vimeo 17
-DOMAIN-SUFFIX,vhx.tv, 代理
-DOMAIN-SUFFIX,vhxqa1.com, 代理
-DOMAIN-SUFFIX,vhxqa2.com, 代理
-DOMAIN-SUFFIX,vhxqa3.com, 代理
-DOMAIN-SUFFIX,vhxqa4.com, 代理
-DOMAIN-SUFFIX,vhxqa6.com, 代理
-DOMAIN-SUFFIX,vimeo-staging.com, 代理
-DOMAIN-SUFFIX,vimeo-staging2.com, 代理
-DOMAIN-SUFFIX,vimeo.com, 代理
-DOMAIN-SUFFIX,vimeo.fr, 代理
-DOMAIN-SUFFIX,vimeobusiness.com, 代理
-DOMAIN-SUFFIX,vimeocdn.com, 代理
-DOMAIN-SUFFIX,vimeogoods.com, 代理
-DOMAIN-SUFFIX,vimeoondemand.com, 代理
-DOMAIN-SUFFIX,vimeostatus.com, 代理
-DOMAIN-SUFFIX,livestream.com, 代理
+DOMAIN-SUFFIX,vhx.tv,代理
+DOMAIN-SUFFIX,vhxqa1.com,代理
+DOMAIN-SUFFIX,vhxqa2.com,代理
+DOMAIN-SUFFIX,vhxqa3.com,代理
+DOMAIN-SUFFIX,vhxqa4.com,代理
+DOMAIN-SUFFIX,vhxqa6.com,代理
+DOMAIN-SUFFIX,vimeo-staging.com,代理
+DOMAIN-SUFFIX,vimeo-staging2.com,代理
+DOMAIN-SUFFIX,vimeo.com,代理
+DOMAIN-SUFFIX,vimeo.fr,代理
+DOMAIN-SUFFIX,vimeobusiness.com,代理
+DOMAIN-SUFFIX,vimeocdn.com,代理
+DOMAIN-SUFFIX,vimeogoods.com,代理
+DOMAIN-SUFFIX,vimeoondemand.com,代理
+DOMAIN-SUFFIX,vimeostatus.com,代理
+DOMAIN-SUFFIX,livestream.com,代理
 
-HOST-KEYWORD,vod-adaptive.akamaized.net, 代理
+HOST-KEYWORD,vod-adaptive.akamaized.net,代理
 
 
 ## WhatsApp 13
-DOMAIN-SUFFIX,wa.me, 代理
-DOMAIN-SUFFIX,whatsapp-plus.info, 代理
-DOMAIN-SUFFIX,whatsapp-plus.me, 代理
-DOMAIN-SUFFIX,whatsapp-plus.net, 代理
-DOMAIN-SUFFIX,whatsapp.cc, 代理
-DOMAIN-SUFFIX,whatsapp.com, 代理
-DOMAIN-SUFFIX,whatsapp.info, 代理
-DOMAIN-SUFFIX,whatsapp.net, 代理
-DOMAIN-SUFFIX,whatsapp.org, 代理
-DOMAIN-SUFFIX,whatsapp.tv, 代理
-DOMAIN-SUFFIX,whatsappbrand.com, 代理
-IP-CIDR, 18.194.0.0/15, 代理, NO-RESOLVE
-IP-CIDR, 34.224.0.0/12, 代理, NO-RESOLVE
+DOMAIN-SUFFIX,wa.me,代理
+DOMAIN-SUFFIX,whatsapp-plus.info,代理
+DOMAIN-SUFFIX,whatsapp-plus.me,代理
+DOMAIN-SUFFIX,whatsapp-plus.net,代理
+DOMAIN-SUFFIX,whatsapp.cc,代理
+DOMAIN-SUFFIX,whatsapp.com,代理
+DOMAIN-SUFFIX,whatsapp.info,代理
+DOMAIN-SUFFIX,whatsapp.net,代理
+DOMAIN-SUFFIX,whatsapp.org,代理
+DOMAIN-SUFFIX,whatsapp.tv,代理
+DOMAIN-SUFFIX,whatsappbrand.com,代理
+IP-CIDR,18.194.0.0/15,代理,no-resolve
+IP-CIDR,34.224.0.0/12,代理,no-resolve
 
 ## wikipedia 18
-DOMAIN-SUFFIX,mediawiki.org, 代理
-DOMAIN-SUFFIX,wikibooks.org, 代理
-DOMAIN-SUFFIX,wikidata.org, 代理
-DOMAIN-SUFFIX,wikimediafoundation.org, 代理
-DOMAIN-SUFFIX,wikimedia.org, 代理
-DOMAIN-SUFFIX,wikinews.org, 代理
-DOMAIN-SUFFIX,wikipedia.org, 代理
-DOMAIN-SUFFIX,wikiquote.org, 代理
-DOMAIN-SUFFIX,wikisource.org, 代理
-DOMAIN-SUFFIX,wikiversity.org, 代理
-DOMAIN-SUFFIX,wikivoyage.org, 代理
-DOMAIN-SUFFIX,wiktionary.org, 代理
-DOMAIN-SUFFIX,wmfusercontent.org, 代理
-DOMAIN-SUFFIX,w.wiki, 代理
+DOMAIN-SUFFIX,mediawiki.org,代理
+DOMAIN-SUFFIX,wikibooks.org,代理
+DOMAIN-SUFFIX,wikidata.org,代理
+DOMAIN-SUFFIX,wikimediafoundation.org,代理
+DOMAIN-SUFFIX,wikimedia.org,代理
+DOMAIN-SUFFIX,wikinews.org,代理
+DOMAIN-SUFFIX,wikipedia.org,代理
+DOMAIN-SUFFIX,wikiquote.org,代理
+DOMAIN-SUFFIX,wikisource.org,代理
+DOMAIN-SUFFIX,wikiversity.org,代理
+DOMAIN-SUFFIX,wikivoyage.org,代理
+DOMAIN-SUFFIX,wiktionary.org,代理
+DOMAIN-SUFFIX,wmfusercontent.org,代理
+DOMAIN-SUFFIX,w.wiki,代理
 
 # Wikimedia Cloud Services
-DOMAIN-SUFFIX,toolforge.org, 代理
-DOMAIN-SUFFIX,wikimediacloud.org, 代理
-DOMAIN-SUFFIX,wmcloud.org, 代理
-DOMAIN-SUFFIX,wmflabs.org, 代理
+DOMAIN-SUFFIX,toolforge.org,代理
+DOMAIN-SUFFIX,wikimediacloud.org,代理
+DOMAIN-SUFFIX,wmcloud.org,代理
+DOMAIN-SUFFIX,wmflabs.org,代理
