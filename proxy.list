@@ -179,7 +179,7 @@ IP-CIDR, 74.125.0.0/16, 美国, NO-RESOLVE
 
 # YouTube
 # YouTube
-DOMAIN-SUFFIX,ggpht.cn @cn,YouTube
+DOMAIN-SUFFIX,ggpht.cn,YouTube
 DOMAIN-SUFFIX,ggpht.com,YouTube
 DOMAIN-SUFFIX,googlevideo.com,YouTube
 DOMAIN-SUFFIX,withyoutube.com,YouTube
@@ -365,16 +365,16 @@ DOMAIN-SUFFIX,youtubetv.com,YouTube
 DOMAIN-SUFFIX,yt.be,YouTube
 DOMAIN-SUFFIX,ytimg.com,YouTube
 
-DOMAIN-SUFFIX,full:jnn-pa.googleapis.com,YouTube
-DOMAIN-SUFFIX,full:wide-youtube.l.google.com,YouTube
-DOMAIN-SUFFIX,full:youtube-ui.l.google.com,YouTube
-DOMAIN-SUFFIX,full:youtube.googleapis.com,YouTube
-DOMAIN-SUFFIX,full:youtubeembeddedplayer.googleapis.com,YouTube
-DOMAIN-SUFFIX,full:youtubei.googleapis.com,YouTube
-DOMAIN-SUFFIX,full:yt3.googleusercontent.com,YouTube
+DOMAIN,jnn-pa.googleapis.com,YouTube
+DOMAIN,wide-youtube.l.google.com,YouTube
+DOMAIN,youtube-ui.l.google.com,YouTube
+DOMAIN,youtube.googleapis.com,YouTube
+DOMAIN,youtubeembeddedplayer.googleapis.com,YouTube
+DOMAIN,youtubei.googleapis.com,YouTube
+DOMAIN,yt3.googleusercontent.com,YouTube
 
 # Ads/tracking
-DOMAIN-SUFFIX,ads.youtube.com @adsggpht.cn @cn,YouTube
+DOMAIN-SUFFIX,ads.youtube.comsggpht.cn,YouTube
 DOMAIN-SUFFIX,ggpht.com,YouTube
 DOMAIN-SUFFIX,googlevideo.com,YouTube
 DOMAIN-SUFFIX,withyoutube.com,YouTube
@@ -560,16 +560,16 @@ DOMAIN-SUFFIX,youtubetv.com,YouTube
 DOMAIN-SUFFIX,yt.be,YouTube
 DOMAIN-SUFFIX,ytimg.com,YouTube
 
-DOMAIN-SUFFIX,full:jnn-pa.googleapis.com,YouTube
-DOMAIN-SUFFIX,full:wide-youtube.l.google.com,YouTube
-DOMAIN-SUFFIX,full:youtube-ui.l.google.com,YouTube
-DOMAIN-SUFFIX,full:youtube.googleapis.com,YouTube
-DOMAIN-SUFFIX,full:youtubeembeddedplayer.googleapis.com,YouTube
-DOMAIN-SUFFIX,full:youtubei.googleapis.com,YouTube
-DOMAIN-SUFFIX,full:yt3.googleusercontent.com,YouTube
+DOMAIN,jnn-pa.googleapis.com,YouTube
+DOMAIN,wide-youtube.l.google.com,YouTube
+DOMAIN,youtube-ui.l.google.com,YouTube
+DOMAIN,youtube.googleapis.com,YouTube
+DOMAIN,youtubeembeddedplayer.googleapis.com,YouTube
+DOMAIN,youtubei.googleapis.com,YouTube
+DOMAIN,yt3.googleusercontent.com,YouTube
 
 # Ads/tracking
-DOMAIN-SUFFIX,ads.youtube.com @ads,YouTube
+DOMAIN-SUFFIX,ads.youtube.coms,YouTube
 #google
 google.ad
 google.ae
@@ -596,7 +596,7 @@ google.ch
 google.ci
 google.cl
 google.cm
-google.cn @cn
+google.cn
 google.co
 google.co.ao
 google.co.bw
@@ -838,7 +838,7 @@ foofle.com
 froogle.com
 fuchsia.dev
 g-tun.com
-g.cn @cn
+g.cn
 g.co
 g.dev
 g.page
@@ -848,7 +848,7 @@ gerritcodereview.com
 getbumptop.com
 ggoogle.com
 gipscorp.com
-gkecnapps.cn @cn
+gkecnapps.cn
 globaledu.org
 gmail.com
 gmodules.com
@@ -875,7 +875,7 @@ googleblog.com
 googlebot.com
 googlecapital.com
 googlecert.net
-googlecnapps.cn @cn
+googlecnapps.cn
 googlecode.com
 googlecommerce.com
 googlecompare.co.uk
@@ -903,9 +903,9 @@ goolge.com
 gooogle.com
 gridaware.app
 gsrc.io
-gstatic.cn @cn
+gstatic.cn
 gstatic.com
-gstaticcnapps.cn @cn
+gstaticcnapps.cn
 gsuite.com
 gvt0.com
 gvt1.com
@@ -1051,176 +1051,176 @@ zukunftswerkstatt.de
 full:google-ohttp-relay-safebrowsing.fastly-edge.com
 
 # Ads/tracking
-2mdn-cn.net @ads
-2mdn.net @ads
-admob-cn.com @ads
-admob.com @ads
-adsense.com @ads
-adsensecustomsearchads.com @ads
-adsenseformobileapps.com @ads
-adservice.google.com @ads
-adtrafficquality.google @ads
-advertisercommunity.com @ads
-advertiserscommunity.com @ads
-adwords-community.com @ads
-adwords.com @ads
-adwordsexpress.com @ads
-analytics-alv.google.com @ads
-app-ads-services.com @ads
-app-analytics-services.com @ads
-app-analytics-services-att.com @ads
-app-measurement-cn.com @ads
-app-measurement.com @ads
-doubleclick-cn.net @ads
-doubleclick.cn @ads
-doubleclick.com @ads
-doubleclick.net @ads
-doubleclick.ne.jp @ads
-fcmatch.google.com @ads
-google-analytics-cn.com @ads
-google-analytics.com @ads
-googleadapis.com @ads
-googleadapis.l.google.com @ads
-googleads-cn.com @ads
-googleads.com @ads
-googleadservices-cn.com @ads
-googleadservices.com @ads
-googleadsserving.cn @ads
-googleanalytics.com @ads
-googleoptimize-cn.com @ads
-googleoptimize.com @ads
-googlesyndication-cn.com @ads
-googlesyndication.com @ads
-googletagmanager-cn.com @ads
-googletagmanager.com @ads
-googletagservices-cn.com @ads
-googletagservices.com @ads
-googletraveladservices-cn.com @ads
-googletraveladservices.com @ads
-googlevads-cn.com @ads
-mail-ads.google.com @ads
-mobileads.google.com @ads
-marketingplatform.google.com @ads
-pagead.l.google.com @ads
-partnerad.l.google.com @ads
-urchin.com @ads
-full:analytics.google.com @ads
+2mdn-cn.nets
+2mdn.nets
+admob-cn.coms
+admob.coms
+adsense.coms
+adsensecustomsearchads.coms
+adsenseformobileapps.coms
+adservice.google.coms
+adtrafficquality.googles
+advertisercommunity.coms
+advertiserscommunity.coms
+adwords-community.coms
+adwords.coms
+adwordsexpress.coms
+analytics-alv.google.coms
+app-ads-services.coms
+app-analytics-services.coms
+app-analytics-services-att.coms
+app-measurement-cn.coms
+app-measurement.coms
+doubleclick-cn.nets
+doubleclick.cns
+doubleclick.coms
+doubleclick.nets
+doubleclick.ne.jps
+fcmatch.google.coms
+google-analytics-cn.coms
+google-analytics.coms
+googleadapis.coms
+googleadapis.l.google.coms
+googleads-cn.coms
+googleads.coms
+googleadservices-cn.coms
+googleadservices.coms
+googleadsserving.cns
+googleanalytics.coms
+googleoptimize-cn.coms
+googleoptimize.coms
+googlesyndication-cn.coms
+googlesyndication.coms
+googletagmanager-cn.coms
+googletagmanager.coms
+googletagservices-cn.coms
+googletagservices.coms
+googletraveladservices-cn.coms
+googletraveladservices.coms
+googlevads-cn.coms
+mail-ads.google.coms
+mobileads.google.coms
+marketingplatform.google.coms
+pagead.l.google.coms
+partnerad.l.google.coms
+urchin.coms
+full:analytics.google.coms
 # https://github.com/AdguardTeam/FiltersRegistry/pull/1154
-# full:fundingchoicesmessages.google.com @ads
+# full:fundingchoicesmessages.google.coms
 
 # Domains and services below are available in China mainland
-# Use in config file like this: "geosite:google@cn"
-265.com @cn
-gvt1-cn.com @cn
-gvt2-cn.com @cn
-full:recaptcha-cn.net @cn
-full:recaptcha.net @cn
-full:www.recaptcha-cn.net @cn
-full:www.recaptcha.net @cn
+# Use in config file like this: "geosite:google"
+265.com
+gvt1-cn.com
+gvt2-cn.com
+full:recaptcha-cn.net
+full:recaptcha.net
+full:www.recaptcha-cn.net
+full:www.recaptcha.net
 
 # The rules below are from https://github.com/felixonmars/dnsmasq-china-list/blob/master/google.china.conf
 # Revision: 94f89bb5065cdff0777ef3a116ecfecb14ca1f56
 # Duplicates removed
-# Use in config file like this: "geosite:google@cn"
-full:2mdn-cn.net @cn
-full:2mdn.net @cn
-full:admob-cn.com @cn
-full:adservice.google.com @cn
-full:app-analytics-services.com @cn
-full:app-measurement-cn.com @cn
-full:app-measurement.com @cn
-full:apps5.oingo.com @cn
-full:avail.googleflights.net @cn
-full:beacons.gcp.gvt2.com @cn
-full:beacons.gvt2.com @cn
-full:beacons2.gvt2.com @cn
-full:beacons3.gvt2.com @cn
-full:c.admob.com @cn
-full:c.android.clients.google.com @cn
-full:cache-management-prod.google.com @cn
-full:cache.pack.google.com @cn
-full:checkin.gstatic.com @cn
-full:clickserve.cc-dt.com @cn
-full:clickserve.dartsearch.net @cn
-full:clickserver.googleads.com @cn
-full:clientservices.googleapis.com @cn
-full:cn.widevine.com @cn
-full:connectivitycheck.gstatic.com @cn
-full:csi.gstatic.com @cn
-full:dartsearch-cn.net @cn
-full:dg-meta.video.google.com @cn
-full:dl.google.com @cn
-full:dl.l.google.com @cn
-full:doubleclick-cn.net @cn
-full:doubleclick.net @cn
-full:download.mlcc.google.com @cn
-full:download.tensorflow.google.com @cn
-full:fontfiles.googleapis.com @cn
-full:fonts.googleapis.com @cn
-full:fonts.gstatic.com @cn
-full:g0.gstatic.com @cn
-full:g1.gstatic.com @cn
-full:g2.gstatic.com @cn
-full:g3.gstatic.com @cn
-full:gonglchuangl.net @cn
-full:gongyichuangyi.net @cn
-full:google-analytics-cn.com @cn
-full:google-analytics.com @cn
-full:googleadservices-cn.com @cn
-full:googleadservices.com @cn
-full:googleanalytics.com @cn
-full:googleapis-cn.com @cn
-full:googleapps-cn.com @cn
-full:googleflights-cn.net @cn
-full:googleoptimize-cn.com @cn
-full:googleoptimize.com @cn
-full:googlesyndication-cn.com @cn
-full:googlesyndication.com @cn
-full:googletagmanager-cn.com @cn
-full:googletagmanager.com @cn
-full:googletagservices-cn.com @cn
-full:googletagservices.com @cn
-full:googletraveladservices-cn.com @cn
-full:googletraveladservices.com @cn
-full:googlevads-cn.com @cn
-full:gstatic-cn.com @cn
-full:gstaticadssl.l.google.com @cn
-full:gtm.oasisfeng.com @cn
-full:imasdk.googleapis.com @cn
-full:pagead-googlehosted.l.google.com @cn
-full:performanceparameters.googleapis.com @cn
-full:prod-controlbe.floonet.goog @cn
-full:prod-databe.floonet.goog @cn
-full:prod.databe.floonet.goog @cn
-full:qiao-cn.com @cn
-full:qpx.googleflights.net @cn
-full:redirector.bdn.dev @cn
-full:redirector.c.chat.google.com @cn
-full:redirector.c.mail.google.com @cn
-full:redirector.c.pack.google.com @cn
-full:redirector.c.youtubeeducation.com @cn
-full:redirector.gcpcdn.gvt1.com @cn
-full:redirector.gvt1.com @cn
-full:redirector.offline-maps.gvt1.com @cn
-full:redirector.snap.gvt1.com @cn
-full:redirector.xn--ngstr-lra8j.com @cn
-full:safebrowsing-cache.google.com @cn
-full:safebrowsing.googleapis.com @cn
-full:service.urchin.com @cn
-full:ssl-google-analytics.l.google.com @cn
-full:ssl.gstatic.com @cn
-full:staging-controlbe.floonet.goog @cn
-full:staging-databe.floonet.goog @cn
-full:staging.databe.floonet.goog @cn
-full:tac.googleapis.com @cn
-full:tools.google.com @cn
-full:update.googleapis.com @cn
-full:wear.googleapis.com @cn
-full:www-google-analytics.l.google.com @cn
-full:www-googletagmanager.l.google.com @cn
-full:www.destinationurl.com @cn
-full:www.gstatic.com @cn
-full:www.pxcc.com @cn
+# Use in config file like this: "geosite:google"
+full:2mdn-cn.net
+full:2mdn.net
+full:admob-cn.com
+full:adservice.google.com
+full:app-analytics-services.com
+full:app-measurement-cn.com
+full:app-measurement.com
+full:apps5.oingo.com
+full:avail.googleflights.net
+full:beacons.gcp.gvt2.com
+full:beacons.gvt2.com
+full:beacons2.gvt2.com
+full:beacons3.gvt2.com
+full:c.admob.com
+full:c.android.clients.google.com
+full:cache-management-prod.google.com
+full:cache.pack.google.com
+full:checkin.gstatic.com
+full:clickserve.cc-dt.com
+full:clickserve.dartsearch.net
+full:clickserver.googleads.com
+full:clientservices.googleapis.com
+full:cn.widevine.com
+full:connectivitycheck.gstatic.com
+full:csi.gstatic.com
+full:dartsearch-cn.net
+full:dg-meta.video.google.com
+full:dl.google.com
+full:dl.l.google.com
+full:doubleclick-cn.net
+full:doubleclick.net
+full:download.mlcc.google.com
+full:download.tensorflow.google.com
+full:fontfiles.googleapis.com
+full:fonts.googleapis.com
+full:fonts.gstatic.com
+full:g0.gstatic.com
+full:g1.gstatic.com
+full:g2.gstatic.com
+full:g3.gstatic.com
+full:gonglchuangl.net
+full:gongyichuangyi.net
+full:google-analytics-cn.com
+full:google-analytics.com
+full:googleadservices-cn.com
+full:googleadservices.com
+full:googleanalytics.com
+full:googleapis-cn.com
+full:googleapps-cn.com
+full:googleflights-cn.net
+full:googleoptimize-cn.com
+full:googleoptimize.com
+full:googlesyndication-cn.com
+full:googlesyndication.com
+full:googletagmanager-cn.com
+full:googletagmanager.com
+full:googletagservices-cn.com
+full:googletagservices.com
+full:googletraveladservices-cn.com
+full:googletraveladservices.com
+full:googlevads-cn.com
+full:gstatic-cn.com
+full:gstaticadssl.l.google.com
+full:gtm.oasisfeng.com
+full:imasdk.googleapis.com
+full:pagead-googlehosted.l.google.com
+full:performanceparameters.googleapis.com
+full:prod-controlbe.floonet.goog
+full:prod-databe.floonet.goog
+full:prod.databe.floonet.goog
+full:qiao-cn.com
+full:qpx.googleflights.net
+full:redirector.bdn.dev
+full:redirector.c.chat.google.com
+full:redirector.c.mail.google.com
+full:redirector.c.pack.google.com
+full:redirector.c.youtubeeducation.com
+full:redirector.gcpcdn.gvt1.com
+full:redirector.gvt1.com
+full:redirector.offline-maps.gvt1.com
+full:redirector.snap.gvt1.com
+full:redirector.xn--ngstr-lra8j.com
+full:safebrowsing-cache.google.com
+full:safebrowsing.googleapis.com
+full:service.urchin.com
+full:ssl-google-analytics.l.google.com
+full:ssl.gstatic.com
+full:staging-controlbe.floonet.goog
+full:staging-databe.floonet.goog
+full:staging.databe.floonet.goog
+full:tac.googleapis.com
+full:tools.google.com
+full:update.googleapis.com
+full:wear.googleapis.com
+full:www-google-analytics.l.google.com
+full:www-googletagmanager.l.google.com
+full:www.destinationurl.com
+full:www.gstatic.com
+full:www.pxcc.com
 
 DOMAIN-SUFFIX, youtubei.googleapis.com, YouTube
 DOMAIN-SUFFIX, youtube.com, YouTube
