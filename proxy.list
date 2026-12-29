@@ -1,139 +1,12 @@
 ## Other website
-DOMAIN, cdn.angruo.com, 代理
-DOMAIN-SUFFIX, v2ex.com, 代理
-DOMAIN-SUFFIX, battle.net, 代理
-DOMAIN-SUFFIX, blizzard.com, 代理
-DOMAIN-SUFFIX, getpricetag.com, 代理
-DOMAIN-SUFFIX, m-team.cc, 代理
-DOMAIN-SUFFIX, science.org, 代理
-DOMAIN-SUFFIX, sciencemag.org, 代理
-DOMAIN-SUFFIX, teamviewer.com, 代理
-DOMAIN-SUFFIX, receiptcheck.quantumult.app, 代理
-DOMAIN-SUFFIX, mojie.app, 代理
-DOMAIN-SUFFIX, lycorisrecoil.org, 代理
-DOMAIN-SUFFIX, xn--gmq396grzd.com, 代理
-DOMAIN, pics.uoepp.com, 代理
-DOMAIN-SUFFIX, lyf520.xyz, 代理
-DOMAIN, hsex.icu, 代理
-DOMAIN, img.955271.com, 代理
-DOMAIN, img.388735.com, 代理
-DOMAIN, 2027.lhggtc.com, 代理
-DOMAIN, yd.flyme.cc, 代理
-DOMAIN, hsex.men, 代理
-DOMAIN, int.ucloud139.xyz, 代理
-DOMAIN, 91porny.com, 代理
-DOMAIN, 91quanji.com, 代理
 DOMAIN, help.steampowered.com, 代理
 DOMAIN, msub.xn--m7r52rosihxm.com, 代理
 
-## Top sites
-DOMAIN-SUFFIX, amazon.com, 代理
-DOMAIN-SUFFIX, bing.com, 代理
-DOMAIN-SUFFIX, bit.ly, 代理
-DOMAIN-SUFFIX, bitbucket.org, 代理
-DOMAIN-SUFFIX, bloomberg.com, 代理
-DOMAIN-SUFFIX, box.net, 代理
-DOMAIN-SUFFIX, cl.ly, 代理
-DOMAIN-SUFFIX, cocoapods.org, 代理
-DOMAIN-SUFFIX, docker.com, 代理
-DOMAIN-SUFFIX, dribbble.com, 代理
-DOMAIN-SUFFIX, duckduckgo.com, 代理
-DOMAIN-SUFFIX, engadget.com, 代理
-DOMAIN-SUFFIX, fast.com, 代理
-DOMAIN-SUFFIX, feedburner.com, 代理
-DOMAIN-SUFFIX, flickr.com, 代理
-DOMAIN-SUFFIX, gravatar.com, 代理
-DOMAIN-SUFFIX, ift.tt, 代理
-DOMAIN-SUFFIX, imgur.com, 代理
-DOMAIN-SUFFIX, j.mp, 代理
-DOMAIN-SUFFIX, licdn.com, 代理
-DOMAIN-SUFFIX, linkedin.com, 代理
-DOMAIN-SUFFIX, medium.com, 代理
-DOMAIN-SUFFIX, nflxvideo.net, 代理
-DOMAIN-SUFFIX, ow.ly, 代理
-DOMAIN-SUFFIX, snapchat.com, 代理
-DOMAIN-SUFFIX, squarespace.com, 代理
-DOMAIN-SUFFIX, stackoverflow.com, 代理
-DOMAIN-SUFFIX, staticflickr.com, 代理
-DOMAIN-SUFFIX, tumblr.com, 代理
-DOMAIN-SUFFIX, twitch.tv, 代理
-DOMAIN-SUFFIX, wsj.com, 代理
-DOMAIN-SUFFIX, wsj.net, 代理
-DOMAIN-SUFFIX, zoom.us, 代理
+#####AI
 
-## CDN
-DOMAIN-SUFFIX, akamai.net, 代理
-DOMAIN-SUFFIX, akamaihd.net, 代理
-DOMAIN-SUFFIX, cloudfront.com, 代理
-DOMAIN-SUFFIX, edgecastcdn.net, 代理
-DOMAIN-SUFFIX, fastly.net, 代理
-DOMAIN-SUFFIX, ssl-images-amazon.com, 代理
 
-## BBC
-DOMAIN-SUFFIX, bbc-reporting-api.app, 代理
-DOMAIN-SUFFIX, bbc.co.uk, 代理
-DOMAIN-SUFFIX, bbc.com, 代理
-DOMAIN-SUFFIX, bbc.in, 代理
-DOMAIN-SUFFIX, bbc.mp-pxcdn.com, 代理
-DOMAIN-SUFFIX, bbc.net.uk, 代理
-DOMAIN-SUFFIX, bbci.co.uk, 代理
-DOMAIN-SUFFIX, bbcmedia.co.uk, 代理
-DOMAIN-SUFFIX, bbcpersian.com, 代理
-DOMAIN-SUFFIX, bbcverticals.com, 代理
-DOMAIN-SUFFIX, bidi.net.uk, 代理
-DOMAIN-KEYWORD, uk-live.akamaized.net, 代理
-DOMAIN-KEYWORD, ww-live.akamaized.net, 代理
+#####
 
-## Blogspot
-DOMAIN-SUFFIX, blogger.com, 代理
-DOMAIN-SUFFIX, blogblog.com, 代理
-DOMAIN-SUFFIX, blogspot.com, 代理
-
-## Chatgpt
-# 核心域名
-DOMAIN-SUFFIX, openai.com, AI
-DOMAIN-SUFFIX, chatgpt.com, AI
-DOMAIN-SUFFIX, ai.com, AI
-DOMAIN-SUFFIX, oaistatic.com, AI
-DOMAIN-SUFFIX, oaiusercontent.com, AI
-
-# API / CDN / 认证 / 风控
-DOMAIN, chat.openai.com.cdn.cloudflare.net, AI
-DOMAIN, openai.com.cdn.cloudflare.net, AI
-DOMAIN, openai-api.arkoselabs.com, AI
-DOMAIN-SUFFIX, api.revenuecat.com, AI
-DOMAIN-SUFFIX, auth0.com, AI
-DOMAIN-SUFFIX, challenges.cloudflare.com, AI
-DOMAIN-SUFFIX, client-api.arkoselabs.com, AI
-DOMAIN-SUFFIX, openaiapi-site.azureedge.net, AI
-DOMAIN-SUFFIX, openaicom.imgix.net, AI
-
-# 实时语音 (LiveKit)
-DOMAIN-SUFFIX, chatgpt.livekit.cloud, AI
-DOMAIN-SUFFIX, host.livekit.cloud, AI
-DOMAIN-SUFFIX, turn.livekit.cloud, AI
-
-# Plus 订阅支付
-DOMAIN-SUFFIX, stripe.com, AI
-
-## claude
-DOMAIN-SUFFIX, anthropic.com, AI
-DOMAIN-SUFFIX, claude.ai, AI
-DOMAIN-SUFFIX, claude.com, AI
-DOMAIN-SUFFIX, prodregistryv2.org, AI
-DOMAIN-SUFFIX, siftscience.com, AI
-
-## cloudflare
-DOMAIN-SUFFIX, cloudflare.com, 代理
-
-## Clubhouse
-DOMAIN-SUFFIX, clubhouseapi.com, 代理
-DOMAIN-SUFFIX, clubhouse.pubnub.com, 代理
-DOMAIN-SUFFIX, joinclubhouse.com, 代理
-DOMAIN-SUFFIX, ap3.agora.io, 代理
-
-## digicert
-DOMAIN-SUFFIX, digicert.com, 代理
 
 ## Dropbox
 DOMAIN-SUFFIX, db.tt, 代理
@@ -204,19 +77,6 @@ DOMAIN-SUFFIX, repo.new, 代理
 DOMAIN-SUFFIX, thegithubshop.com, 代理
 
 ## Google
-# Gemini
-DOMAIN-SUFFIX, gemini.google.com, AI
-DOMAIN-SUFFIX, bard.google.com, AI
-DOMAIN-SUFFIX, aistudio.google.com, AI
-DOMAIN-SUFFIX, makersuite.google.com, AI
-DOMAIN-SUFFIX, ai.google.dev, AI
-DOMAIN-SUFFIX, generativelanguage.googleapis.com, AI
-DOMAIN-SUFFIX, aiplatform.googleapis.com, AI
-DOMAIN-SUFFIX, alkalimakersuite-pa.clients6.google.com, AI
-DOMAIN-SUFFIX, proactivebackend-pa.googleapis.com, AI
-DOMAIN, webchannel-alkalimakersuite-pa.clients6.google.com, AI
-DOMAIN, googleapis.l.google.com, AI
-DOMAIN, generativelanguage.l.google.com, AI
 
 # Google Voice
 DOMAIN-SUFFIX, voice.google.com, 美国
@@ -267,9 +127,6 @@ DOMAIN-SUFFIX, app-ads-services.com, 代理
 DOMAIN-SUFFIX, app-analytics-services.com, 代理
 
 
-## Grok
-DOMAIN-SUFFIX, x.ai, 代理
-DOMAIN-SUFFIX, featureassets.org, 代理
 
 ## Instagram
 DOMAIN-SUFFIX, cdninstagram.com, 代理
@@ -286,80 +143,6 @@ DOMAIN-SUFFIX, instagram.com, 代理
 DOMAIN-SUFFIX, instagrampartners.com, 代理
 DOMAIN-SUFFIX, threads.net, 代理
 IP-CIDR, 31.13.64.0/20, 代理, NO-RESOLVE
-
-## Jsdelivr
-DOMAIN-SUFFIX, jsdelivr.com, 代理
-DOMAIN-SUFFIX, jsdelivr.net, 代理
-DOMAIN-SUFFIX, esm.run, 代理
-DOMAIN, cdn.jsdelivr.net, 代理
-
-## LINE
-DOMAIN-SUFFIX, line.naver.jp, 代理
-DOMAIN-SUFFIX, line.me, 代理
-DOMAIN-SUFFIX, line-apps.com, 代理
-DOMAIN-SUFFIX, line-cdn.net, 代理
-DOMAIN-SUFFIX, line-scdn.net, 代理
-DOMAIN-SUFFIX, gcld-line.com, 代理
-DOMAIN-SUFFIX, lin.ee, 代理
-DOMAIN-SUFFIX, line-apps-beta.com, 代理
-DOMAIN-SUFFIX, line-apps-rc.com, 代理
-DOMAIN-SUFFIX, line-beta.me, 代理
-DOMAIN-SUFFIX, line.biz, 代理
-DOMAIN-SUFFIX, linecorp.com, 代理
-DOMAIN-SUFFIX, linefriends.com, 代理
-DOMAIN-SUFFIX, linefriends.com.tw, 代理
-DOMAIN-SUFFIX, linegame.jp, 代理
-DOMAIN-SUFFIX, linemobile.com, 代理
-DOMAIN-SUFFIX, linemyshop.com, 代理
-DOMAIN-SUFFIX, lineshoppingseller.com, 代理
-DOMAIN-SUFFIX, linetv.tw, 代理
-DOMAIN-SUFFIX, nhncorp.jp, 代理
-
-## Nytimes
-DOMAIN-SUFFIX, nyt.com, 代理
-DOMAIN-SUFFIX, nyt.net, 代理
-DOMAIN-SUFFIX, nytchina.com, 代理
-DOMAIN-SUFFIX, nytcn.me, 代理
-DOMAIN-SUFFIX, nytco.com, 代理
-DOMAIN-SUFFIX, nyti.ms, 代理
-DOMAIN-SUFFIX, nytimes.com, 代理
-DOMAIN-SUFFIX, nytstyle.com, 代理
-DOMAIN-SUFFIX, timestalks.com, 代理
-
-## Opera
-DOMAIN, news-af.feednews.com, 代理
-DOMAIN, news.opera-api.com, 代理
-DOMAIN, ofi-sub.osp.opera.software, 代理
-DOMAIN, 0a03yr-skadsdkless.appsflyersdk.com, 代理
-DOMAIN, 0a03yr-inapps.appsflyersdk.com, 代理
-
-## SoundCloud
-DOMAIN-SUFFIX, soundcloud.com, 代理
-DOMAIN-SUFFIX, sndcdn.com, 代理
-
-## Spotify
-DOMAIN-SUFFIX, byspotify.com, 代理
-DOMAIN-SUFFIX, pscdn.co, 代理
-DOMAIN-SUFFIX, scdn.co, 代理
-DOMAIN-SUFFIX, spoti.fi, 代理
-DOMAIN-SUFFIX, spotify-everywhere.com, 代理
-DOMAIN-SUFFIX, spotify.com, 代理
-DOMAIN-SUFFIX, spotify.design, 代理
-DOMAIN-SUFFIX, spotifycdn.com, 代理
-DOMAIN-SUFFIX, spotifycdn.net, 代理
-DOMAIN-SUFFIX, spotifycharts.com, 代理
-DOMAIN-SUFFIX, spotifycodes.com, 代理
-DOMAIN-SUFFIX, spotifyforbrands.com, 代理
-DOMAIN-SUFFIX, spotifyjobs.com, 代理
-DOMAIN, audio-ak-spotify-com.akamaized.net, 代理
-DOMAIN, audio4-ak-spotify-com.akamaized.net, 代理
-DOMAIN, cdn-spotify-experiments.conductrics.com, 代理
-DOMAIN, heads-ak-spotify-com.akamaized.net, 代理
-DOMAIN, heads4-ak-spotify-com.akamaized.net, 代理
-DOMAIN, spotify.com.edgesuite.net, 代理
-DOMAIN, spotify.map.fastly.net, 代理
-DOMAIN, spotify.map.fastlylb.net, 代理
-IP-ASN, 54113, 代理, NO-RESOLVE
 
 ## telegram
 DOMAIN-SUFFIX, imem.app, 代理
@@ -487,13 +270,3 @@ DOMAIN-SUFFIX, toolforge.org, 代理
 DOMAIN-SUFFIX, wikimediacloud.org, 代理
 DOMAIN-SUFFIX, wmcloud.org, 代理
 DOMAIN-SUFFIX, wmflabs.org, 代理
-
-## Wordpress
-DOMAIN-SUFFIX, videopress.com, 代理
-DOMAIN-SUFFIX, w.org, 代理
-DOMAIN-SUFFIX, wordpress.com, 代理
-DOMAIN-SUFFIX, wordpress.org, 代理
-DOMAIN-SUFFIX, wordpress.tv, 代理
-DOMAIN-SUFFIX, wp-themes.com, 代理
-DOMAIN-SUFFIX, wp.com, 代理
-DOMAIN-SUFFIX, wpvip.com, 代理
