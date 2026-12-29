@@ -571,7 +571,7 @@ DOMAIN,yt3.googleusercontent.com,YouTube
 DOMAIN-SUFFIX,ads.youtube.coms,YouTube
 
 
-###google
+###google 633
 DOMAIN-SUFFIX,google.ad,代理
 DOMAIN-SUFFIX,google.ae,代理
 DOMAIN-SUFFIX,google.al,代理
@@ -1222,50 +1222,6 @@ DOMAIN,www-googletagmanager.l.google.com,代理
 DOMAIN,www.destinationurl.com,代理
 DOMAIN,www.gstatic.com,代理
 DOMAIN,www.pxcc.com,代理
-
-DOMAIN-SUFFIX, youtubei.googleapis.com, YouTube
-DOMAIN-SUFFIX, youtube.com, YouTube
-DOMAIN-SUFFIX, youtu.be, YouTube
-DOMAIN-SUFFIX, yt.be, YouTube
-DOMAIN-SUFFIX, googlevideo.com, YouTube
-DOMAIN-SUFFIX, ytimg.com, YouTube
-DOMAIN, youtube-nocookie.com, YouTube
-DOMAIN, withyoutube.com, YouTube
-DOMAIN, wide-youtube.l.google.com, YouTube
-DOMAIN, youtube-ui.l.google.com, YouTube
-DOMAIN-SUFFIX, youtubeeducation.com, YouTube
-DOMAIN-SUFFIX, youtubefanfest.com, YouTube
-DOMAIN-SUFFIX, youtubegaming.com, YouTube
-DOMAIN-SUFFIX, youtubego.com, YouTube
-DOMAIN-SUFFIX, youtubei.googleapis.com, YouTube
-DOMAIN-SUFFIX, youtubekids.com, YouTube
-DOMAIN-SUFFIX, youtubemobilesupport.com, YouTube
-
-# Google
-DOMAIN, oauth2.googleapis.com, 代理
-DOMAIN, mtalk.google.com, 代理
-DOMAIN-SUFFIX, google.com, 代理
-DOMAIN-SUFFIX, google.com.hk, 代理
-DOMAIN-SUFFIX, googleapis.com, AI
-DOMAIN-SUFFIX, googleusercontent.com, 代理
-DOMAIN-SUFFIX, gstatic.com, 代理
-DOMAIN-SUFFIX, gmail.com, 代理
-DOMAIN-SUFFIX, ggpht.com, 代理
-DOMAIN-SUFFIX, recaptcha.net, 代理
-DOMAIN-SUFFIX, appspot.com, 代理
-DOMAIN-SUFFIX, firebaseio.com, 代理
-DOMAIN-SUFFIX, android.com, 代理
-DOMAIN-SUFFIX, chrome.com, 代理
-DOMAIN-SUFFIX, chromium.org, 代理
-DOMAIN-SUFFIX, gvt0.com, 代理
-DOMAIN-SUFFIX, gvt1.com, 代理
-DOMAIN-SUFFIX, gvt3.com, 代理
-DOMAIN-SUFFIX, xn--ngstr-lra8j.com, 代理
-
-DOMAIN-SUFFIX, app-ads-services.com, 代理
-DOMAIN-SUFFIX, app-analytics-services.com, 代理
-
-
 
 
 ## Dropbox
